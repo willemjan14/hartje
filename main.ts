@@ -1,3 +1,9 @@
-basic.forever(function () {
-    basic.showString("Willem-jan")
+input.onButtonPressed(Button.A, function () {
+    basic.showLeds(`
+        # . . . .
+        # . . . .
+        # . . . .
+        # . . . .
+        # . . . .
+        `)
 })
