@@ -1,7 +1,7 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="Hg)^7Sr8c;6b`).(%N}E" x="322" y="226"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="}o0!o5UV|k_}e~JDnp$#"><field name="LEDS">`
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="Hg)^7Sr8c;6b`).(%N}E" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="device_show_leds" id="}o0!o5UV|k_}e~JDnp$#"><field name="LEDS">`
         # . . . . 
         # . . . . 
         # . . . . 
         # . . . . 
         # . . . .
-        `</field></block></statement></block><block type="device_clear_display" id="p$31Oj#cZ@hH/]$[Q}5j" disabled-reasons="pxt_automatic_disabled" x="49" y="839"></block></xml>
+        `</field><next><block type="device_clear_display" id="p$31Oj#cZ@hH/]$[Q}5j"></block></next></block></statement></block></xml>
