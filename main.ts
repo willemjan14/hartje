@@ -6,7 +6,13 @@ basic.forever(function () {
         . . # . .
         . . . . .
         `)
-    basic.clearScreen()
+    basic.showLeds(`
+        . . . . .
+        . . . . .
+        . . . . .
+        . . . . .
+        . . . . .
+        `)
     basic.showLeds(`
         . . . . .
         . # . # .
@@ -14,5 +20,11 @@ basic.forever(function () {
         . . # . .
         . . . . .
         `)
-    basic.clearScreen()
+    basic.showLeds(`
+        . . . . .
+        . . . . .
+        . . . . .
+        . . . . .
+        . . . . .
+        `)
 })

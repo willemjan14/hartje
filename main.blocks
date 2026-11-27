@@ -4,10 +4,22 @@
         . # # # . 
         . . # . . 
         . . . . .
-        `</field><next><block type="device_clear_display" id="NNVq@1#?5im]1y;^q4(q"><next><block type="device_show_leds" id="J8rc:6:%XzllWtR|1}ff"><field name="LEDS">`
+        `</field><next><block type="device_show_leds" id="1Lh-Cxh+=3KOH*K(4qZy"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field><next><block type="device_show_leds" id="J8rc:6:%XzllWtR|1}ff"><field name="LEDS">`
         . . . . . 
         . # . # . 
         . # # # . 
         . . # . . 
         . . . . .
-        `</field><next><block type="device_clear_display" id="p$31Oj#cZ@hH/]$[Q}5j"></block></next></block></next></block></next></block></statement></block></xml>
+        `</field><next><block type="device_show_leds" id="OZYM9Z,G{BM1|^2lh+is"><field name="LEDS">`
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . . 
+        . . . . .
+        `</field></block></next></block></next></block></next></block></statement></block><block type="device_clear_display" id="p$31Oj#cZ@hH/]$[Q}5j" disabled-reasons="pxt_automatic_disabled" x="49" y="839"></block></xml>
